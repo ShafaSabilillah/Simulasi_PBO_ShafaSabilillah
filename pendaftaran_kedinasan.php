@@ -16,11 +16,11 @@ class PendaftaranKedinasan extends Pendaftaran {
 
     // Menggugurkan kewajiban abstract method (belum diisi logika biaya)
     public function hitungTotalBiaya() {
-        return 0; 
+        return $this->biayaPendaftaranDasar * 1.25; 
     }
 
     public function tampilkanInfoJalur() {
-        return ""; 
+        return "Instansi: {$this->instansiSponsor} | No SK: {$this->skIkatanDinas}"; 
     }
 
     // Metode Query Spesifik

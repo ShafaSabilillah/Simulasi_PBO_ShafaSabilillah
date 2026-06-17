@@ -16,11 +16,11 @@ class PendaftaranReguler extends Pendaftaran {
 
     // Menggugurkan kewajiban abstract method (belum diisi logika biaya)
     public function hitungTotalBiaya() {
-        return 0; 
+        return $this->biayaPendaftaranDasar; 
     }
 
     public function tampilkanInfoJalur() {
-        return ""; 
+        return "Prodi: {$this->pilihanProdi} | Kampus: {$this->lokasiKampus}"; 
     }
 
     // Metode Query Spesifik

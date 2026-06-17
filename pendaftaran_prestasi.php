@@ -16,11 +16,11 @@ class PendaftaranPrestasi extends Pendaftaran {
 
     // Menggugurkan kewajiban abstract method (belum diisi logika biaya)
     public function hitungTotalBiaya() {
-        return 0; 
+        return $this->biayaPendaftaranDasar - 50000; 
     }
 
     public function tampilkanInfoJalur() {
-        return ""; 
+        return "Prestasi: {$this->jenisPrestasi} ({$this->tingkatPrestasi})"; 
     }
 
     // Metode Query Spesifik
